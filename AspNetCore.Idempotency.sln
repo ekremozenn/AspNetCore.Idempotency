@@ -1,0 +1,73 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCore.Idempotency", "src\AspNetCore.Idempotency\AspNetCore.Idempotency.csproj", "{1FA0B61D-1153-4318-89D2-D8952123CC9B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNetCore.Idempotency.Tests", "tests\AspNetCore.Idempotency.Tests\AspNetCore.Idempotency.Tests.csproj", "{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{5D20AA90-6969-D8BD-9DCD-8634F4692FDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sample.Api", "samples\Sample.Api\Sample.Api.csproj", "{F206578B-6FE8-4F5D-91E9-20713D19CE17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|x64.Build.0 = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Debug|x86.Build.0 = Debug|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|x64.ActiveCfg = Release|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|x64.Build.0 = Release|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|x86.ActiveCfg = Release|Any CPU
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B}.Release|x86.Build.0 = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|x64.Build.0 = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Debug|x86.Build.0 = Debug|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|x64.ActiveCfg = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|x64.Build.0 = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|x86.ActiveCfg = Release|Any CPU
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4}.Release|x86.Build.0 = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|x64.Build.0 = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Debug|x86.Build.0 = Debug|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|x64.ActiveCfg = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|x64.Build.0 = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|x86.ActiveCfg = Release|Any CPU
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1FA0B61D-1153-4318-89D2-D8952123CC9B} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{1FC20BAD-5E04-4AF0-BCEB-0437412FA7D4} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+		{F206578B-6FE8-4F5D-91E9-20713D19CE17} = {5D20AA90-6969-D8BD-9DCD-8634F4692FDA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+### Create an order (send twice: the second call is replayed, not executed)
+POST http://localhost:5000/orders
+Content-Type: application/json
+Idempotency-Key: 3f1c2a7e-order-001
+
+{ "product": "Keyboard", "quantity": 1 }
+
+### List orders (still only one)
+GET http://localhost:5000/orders
